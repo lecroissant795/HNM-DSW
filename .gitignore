@@ -1,9 +1,2 @@
-# Code only: client documents and local tooling stay out of this public repo
-docs/
-*.pdf
+# Local tooling
 .claude/
-
-# Build output and dependencies
-node_modules/
-dist/
-*.tsbuildinfo
